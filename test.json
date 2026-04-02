@@ -1,0 +1,40 @@
+[
+  {
+    "name": "CinemaBox",
+    "category": "Entertainment",
+    "description": "A streaming-style media browser with curated content.",
+    "version": "2.4.1",
+    "urls": [
+      "https://example.com/cinemabox-v2.4.1.apk",
+      "https://mirror.example.com/cinemabox-latest.apk"
+    ]
+  },
+  {
+    "name": "FileMaster Pro",
+    "category": "Tools",
+    "description": "A powerful file manager with cloud integration.",
+    "version": "1.9.0",
+    "urls": [
+      "https://example.com/filemasterpro.apk"
+    ]
+  },
+  {
+    "name": "RetroPlay",
+    "category": "Games",
+    "description": "A retro gaming launcher with emulator support.",
+    "version": "3.0.2",
+    "urls": [
+      "https://example.com/retroplay.apk",
+      "https://cdn.example.com/retroplay-data.zip"
+    ]
+  },
+  {
+    "name": "WeatherNow",
+    "category": "Utilities",
+    "description": "A clean, fast weather app with radar and alerts.",
+    "version": "5.1.7",
+    "urls": [
+      "https://example.com/weathernow.apk"
+    ]
+  }
+]
