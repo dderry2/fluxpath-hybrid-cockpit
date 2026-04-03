@@ -25,7 +25,7 @@
     "description": "App for watching movies and TV Shows",
     "version": "1.17",
     "urls": [
-      "https://http://misfitmods.com/apkstore/Uk.turks%20App%20AF%20v1.1.7.apk",
+      "http://misfitmods.com/apkstore/Uk.turks%20App%20AF%20v1.1.7.apk"
     ]
   },
   {
@@ -46,7 +46,6 @@
       "http://misfitmods.com/apkstore/NovaTV_v2.4.1_Official.apk",
       "http://misfitmods.com/apkstore/BearPlayerAF-2.20.26-Spydog.apk"
     ]
-  },
   },
   {
     "name": "Astoncine",
