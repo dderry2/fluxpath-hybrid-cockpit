@@ -1,59 +1,79 @@
 [
   {
-    "name": "CinemaBox",
+    "name": "HiveTV",
     "category": "Entertainment",
-    "description": "Stream curated movies and shows.",
-    "version": "2.4.1",
+    "description": "needs configuration - see your local dealer for settings-Hive-tivimate-smarters",
+    "version": "na",
     "urls": [
-      "https://example.com/cinemabox-v2.4.1.apk",
-      "https://mirror.example.com/cinemabox-latest.apk"
+      "https://aftv.news/6904278",
+      "https://aftv.news/174608",
+      "https://aftv.news/9294308"
     ]
   },
   {
-    "name": "FileMaster Pro",
+    "name": "STB",
     "category": "Tools",
-    "description": "Advanced file manager with cloud sync.",
-    "version": "1.9.0",
+    "description": "STB Emulator - needs configuration - see your local dealer for settings",
+    "version": "na",
     "urls": [
-      "https://example.com/filemasterpro.apk"
+      "https://www.dropbox.com/scl/fi/ejho9e1djzzitax70i88k/StbEmu_Pro__v2.0.9.8_20009082_8dc664.apk?rlkey=oq6b1aqm9drhmrr5645n61p0l&st=npvkvfn8&dl=1"
     ]
   },
   {
-    "name": "RetroPlay",
-    "category": "Games",
-    "description": "Retro gaming launcher with emulator support.",
-    "version": "3.0.2",
+    "name": "UKTurks",
+    "category": "Entertainment",
+    "description": "App for watching movies and TV Shows",
+    "version": "1.17",
     "urls": [
-      "https://example.com/retroplay.apk",
-      "https://cdn.example.com/retroplay-data.zip"
+      "https://http://misfitmods.com/apkstore/Uk.turks%20App%20AF%20v1.1.7.apk",
     ]
   },
   {
-    "name": "WeatherNow",
-    "category": "Utilities",
-    "description": "Fast weather app with radar and alerts.",
+    "name": "BeeTV",
+    "category": "Entertainment",
+    "description": "App for watching movies and TV Shows",
     "version": "5.1.7",
     "urls": [
-      "https://example.com/weathernow.apk"
+      "http://misfitmods.com/apkstore/BeeTV_v4.6.1_Official.apk"
     ]
   },
   {
-    "name": "SecureVault",
-    "category": "Security",
-    "description": "Encrypted file locker and password manager.",
+    "name": "NovaTV",
+    "category": "Entertainment",
+    "description": "App for watching movies and TV Shows.",
+    "version": "4.3.0",
+    "urls": [
+      "http://misfitmods.com/apkstore/NovaTV_v2.4.1_Official.apk",
+      "http://misfitmods.com/apkstore/BearPlayerAF-2.20.26-Spydog.apk"
+    ]
+  },
+  },
+  {
+    "name": "Astoncine",
+    "category": "Entertainment",
+    "description": "App for watching movies and TV Shows.",
     "version": "4.3.0",
     "urls": [
       "https://example.com/securevault.apk"
     ]
   },
   {
-    "name": "StreamPilot",
-    "category": "Media",
-    "description": "Multi-source streaming dashboard.",
+    "name": "TeaTV",
+    "category": "Entertainment",
+    "description": "App for watching movies and TV Shows.",
+    "version": "4.3.0",
+    "urls": [
+      "http://misfitmods.com/apkstore/TeaTV_v11.1.8r_Official.apk",
+      "http://misfitmods.com/apkstore/Teatv.tPlayer-8.0a-mod.apk"
+    ]
+  },
+  {
+    "name": "PopCornHD",
+    "category": "Entertainment",
+    "description": "App for watching movies and TV Shows.",
     "version": "1.2.5",
     "urls": [
-      "https://example.com/streampilot.apk",
-      "https://mirror.example.com/streampilot-v1.2.5.apk"
+      "http://misfitmods.com/apkstore/Popcorn-HD-v1.0.0%5bAndriod-TV%5d.apk"
     ]
   }
 ]
